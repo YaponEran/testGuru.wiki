@@ -1,2 +1,2 @@
 # Test Guru ER Diagram
-![Diagram](https://drive.google.com/file/d/11NHho16w2S9wNaqXvZl3FQ1yfbTn0cK2/view?usp=sharing)
+[ER-diagram link to png (public)](https://drive.google.com/drive/folders/16KxcPkvWQ2kBdVz5hwIpWt1ZB4p9QVCv)
